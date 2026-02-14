@@ -1,52 +1,46 @@
-# 🧮 Calculadora Web
+Calculadora
 
-Una calculadora web moderna y funcional desarrollada con HTML, CSS y JavaScript.
+Una calculadora usa HTML, CSS y JavaScript.
+Características
 
-## 📋 Características
+- Operaciones básicas: suma, resta, multiplicación y división
+- Interfaz moderna y atractiva
+- Responsive (se adapta a diferentes tamaños de pantalla)
+- Soporte para teclado
+- Prevención de errores (división por cero, múltiples puntos decimales)
 
-- ✅ Operaciones básicas: suma, resta, multiplicación y división
-- ✅ Interfaz moderna y atractiva
-- ✅ Responsive (se adapta a diferentes tamaños de pantalla)
-- ✅ Soporte para teclado
-- ✅ Prevención de errores (división por cero, múltiples puntos decimales)
-
-## 🚀 Demo
-
-Puedes ver la calculadora en acción abriendo el archivo `index.html` en tu navegador.
-
-## 💻 Tecnologías utilizadas
+Puedes ver la calculadora en acción abriendo el archivo `index.html` en tu navegador.Tecnologías utilizadas
 
 - HTML5
 - CSS3
 - JavaScript (Vanilla)
 
-## 🎮 Uso
+Uso
 
-### Con el mouse:
+Con el mouse:
 - Haz clic en los botones para realizar operaciones
 
-### Con el teclado:
-- **Números**: 0-9
+Con el teclado:
+- **Numeros**: 0-9
 - **Operadores**: +, -, *, /
 - **Calcular**: Enter o =
 - **Borrar último dígito**: Backspace
 - **Limpiar todo**: Escape
 
-## 📂 Estructura del proyecto
+Estructura del proyecto
 
-```
 calculadora-web/
 │
 ├── index.html      # Estructura HTML
 ├── styles.css      # Estilos CSS
 ├── script.js       # Lógica JavaScript
 └── README.md       # Documentación
-```
 
-## 👨‍💻 Autor
 
-Tu nombre aquí
+Autor
 
-## 📄 Licencia
+Alex David Tola Julian
 
-Este proyecto está bajo la Licencia MIT.
+Licencia
+
+Este proyecto está bajo la Licencia MIT
