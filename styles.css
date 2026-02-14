@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+.calculadora {
+    background: #2d2d2d;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 340px;
+}
+
+.display {
+    background: #1a1a1a;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.operacion-anterior {
+    color: #888;
+    font-size: 18px;
+    min-height: 25px;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.operacion-actual {
+    color: #fff;
+    font-size: 36px;
+    font-weight: bold;
+    min-height: 45px;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.boton {
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.boton:hover {
+    transform: scale(1.05);
+}
+
+.boton:active {
+    transform: scale(0.95);
+}
+
+.numero {
+    background: #505050;
+    color: #fff;
+}
+
+.numero:hover {
+    background: #606060;
+}
+
+.operador {
+    background: #ff9500;
+    color: #fff;
+}
+
+.operador:hover {
+    background: #ffaa33;
+}
+
+.especial {
+    background: #a6a6a6;
+    color: #000;
+}
+
+.especial:hover {
+    background: #b6b6b6;
+}
+
+.igual {
+    background: #4caf50;
+    color: #fff;
+    grid-row: span 2;
+}
+
+.igual:hover {
+    background: #5cbf60;
+}
+
+.span-2 {
+    grid-column: span 2;
+}
+
+@media (max-width: 400px) {
+    .calculadora {
+        width: 100%;
+        max-width: 340px;
+    }
+}

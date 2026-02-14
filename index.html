@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculadora">
+            <div class="display">
+                <div class="operacion-anterior" id="operacion-anterior"></div>
+                <div class="operacion-actual" id="operacion-actual">0</div>
+            </div>
+            
+            <div class="botones">
+                <button class="boton especial" onclick="limpiarTodo()">AC</button>
+                <button class="boton especial" onclick="borrar()">DEL</button>
+                <button class="boton operador" onclick="agregarOperador('÷')">÷</button>
+                <button class="boton operador" onclick="agregarOperador('×')">×</button>
+                
+                <button class="boton numero" onclick="agregarNumero('7')">7</button>
+                <button class="boton numero" onclick="agregarNumero('8')">8</button>
+                <button class="boton numero" onclick="agregarNumero('9')">9</button>
+                <button class="boton operador" onclick="agregarOperador('-')">-</button>
+                
+                <button class="boton numero" onclick="agregarNumero('4')">4</button>
+                <button class="boton numero" onclick="agregarNumero('5')">5</button>
+                <button class="boton numero" onclick="agregarNumero('6')">6</button>
+                <button class="boton operador" onclick="agregarOperador('+')">+</button>
+                
+                <button class="boton numero" onclick="agregarNumero('1')">1</button>
+                <button class="boton numero" onclick="agregarNumero('2')">2</button>
+                <button class="boton numero" onclick="agregarNumero('3')">3</button>
+                <button class="boton igual" onclick="calcular()">=</button>
+                
+                <button class="boton numero span-2" onclick="agregarNumero('0')">0</button>
+                <button class="boton numero" onclick="agregarNumero('.')">.</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
